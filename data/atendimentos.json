@@ -1,0 +1,13 @@
+[
+  {
+    "id": "1776889785364",
+    "data": "2026-04-22",
+    "atendente": "Fulano",
+    "cliente": "Ciclano",
+    "status": "Pago",
+    "servico": "Cozinha",
+    "valor": 500,
+    "cidade": "Rio de Janeiro",
+    "estado": "RJ"
+  }
+]
